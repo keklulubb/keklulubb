@@ -6,7 +6,7 @@
   <a href="https://aniyah.dev"><img src="assets/buttons/site.svg" alt="aniyah.dev" height="44"></a>&nbsp;
   <a href="https://www.linkedin.com/in/aniyah-bohnen/"><img src="assets/buttons/linkedin.svg" alt="LinkedIn" height="44"></a>&nbsp;
   <a href="https://devpost.com/keklulubb"><img src="assets/buttons/devpost.svg" alt="Devpost" height="44"></a>&nbsp;
-  <a href="mailto:aba296@sfu.ca"><img src="assets/buttons/email.svg" alt="Email" height="44"></a>
+  <a href="mailto:bohnena@protonmail.com"><img src="assets/buttons/email.svg" alt="Email" height="44"></a>
 </p>
 
 <h2>hi there, i'm aniyah <img src="assets/pixel/bunny.svg" width="44" alt=""></h2>
@@ -37,8 +37,8 @@ aniyah = {
                   "software dev @ SFU Surge"],
     "code": ["Python", "TypeScript", "SQL",
              "C++", "R", "MATLAB"],
-    "tools": ["PyTorch", "Pandas", "scikit-learn",
-              "React", "Docker", "Slurm", "AWS"],
+    "tools": ["Pandas", "scikit-learn", "React",
+              "Docker", "Slurm", "AWS"],
     "wins": {
         "ShopGuard": "2nd place @ AI Champion Ship",
         "CosmoCare": "Best Gemini @ Hack the Galaxy",
