@@ -15,7 +15,9 @@
   AI/ML data researcher at MANTA Lab
   <img src="assets/pixel/magnifier.svg" width="28" alt="">
   <br>
-  Software developer at <a href="https://sfusurge.com">SFU Surge</a>
+  SWE at Develop for Good
+  <br>
+  SWE at <a href="https://sfusurge.com">SFU Surge</a>
   <img src="assets/pixel/laptop.svg" width="28" alt="">
   <br>
   Computer Science + Mathematics at <a href="https://www.sfu.ca">Simon Fraser University</a>
@@ -34,7 +36,8 @@ aniyah = {
     "based_in": "Vancouver, BC",
     "studying": "CS + Math @ Simon Fraser University",
     "doing_now": ["AI/ML research @ MANTA Lab",
-                  "software dev @ SFU Surge"],
+                  "swe @ Develop for Good",
+                  "swe @ SFU Surge"],
     "code": ["Python", "TypeScript", "SQL",
              "C++", "R", "MATLAB"],
     "tools": ["Pandas", "scikit-learn", "React",
